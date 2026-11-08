@@ -29,7 +29,8 @@ def check(root):
             p = os.path.join(dirpath, f)
             if os.path.relpath(p, root) in GRANDFATHERED_FILES: continue
             try:
-                lines = open(p, encoding='utf-8', errors='replace').read().splitlines()
+                with open(p, encoding='utf-8', errors='replace') as handle:
+                    lines = handle.read().splitlines()
             except OSError:
                 continue
             real = sum(1 for ln in lines if ln.strip() and not ln.strip().startswith(('//','#','/*','*','--')))

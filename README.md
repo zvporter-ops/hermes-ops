@@ -85,6 +85,18 @@ Run on the author's host, 2026-11-03:
 - `model_bench.py` against a live vLLM endpoint → `TTFT=1.54s  TPS=39.6  Tokens=61  [PASS]`, exit 0.
 - `spark_health_check.py` → `[SILENT]` on a healthy endpoint; `compression_watchdog.py` → `[SILENT]`.
 
+## Tests
+
+```bash
+python3 -m unittest discover -s tests -v    # 6 tests
+```
+
+`tests/test_repo_shape.py` exercises the janitor directly: oversize files flagged with a `SPLIT` message,
+comments and blank lines excluded from the count, skipped directories ignored, and the file-count rule.
+
+CI compiles every module, runs the suite, and runs the janitor on the repo itself
+(`.github/workflows/ci.yml`).
+
 ## License
 
 MIT. See `LICENSE`.
