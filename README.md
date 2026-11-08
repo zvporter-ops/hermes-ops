@@ -101,10 +101,10 @@ CI compiles every module, runs the suite, and runs the janitor on the repo itsel
 
 Part of a set built on the same host:
 
-- [`transcript-forge`](https://github.com/YOUR_USER/transcript-forge) — two-pass transcript distillation with a
+- [`transcript-forge`](https://github.com/zvporter-ops/transcript-forge) — two-pass transcript distillation with a
   mechanical quote gate
-- [`cgp`](https://github.com/YOUR_USER/cgp) — confidence-gated retrieval that abstains when the corpus is silent
-- [`hermes-skills`](https://github.com/YOUR_USER/hermes-skills) — 39 agent skills, including the ops conventions
+- [`cgp`](https://github.com/zvporter-ops/cgp) — confidence-gated retrieval that abstains when the corpus is silent
+- [`hermes-skills`](https://github.com/zvporter-ops/hermes-skills) — 39 agent skills, including the ops conventions
   these scripts encode
 
 ## License
