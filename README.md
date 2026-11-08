@@ -97,6 +97,16 @@ comments and blank lines excluded from the count, skipped directories ignored, a
 CI compiles every module, runs the suite, and runs the janitor on the repo itself
 (`.github/workflows/ci.yml`).
 
+## Related
+
+Part of a set built on the same host:
+
+- [`transcript-forge`](https://github.com/YOUR_USER/transcript-forge) — two-pass transcript distillation with a
+  mechanical quote gate
+- [`cgp`](https://github.com/YOUR_USER/cgp) — confidence-gated retrieval that abstains when the corpus is silent
+- [`hermes-skills`](https://github.com/YOUR_USER/hermes-skills) — 39 agent skills, including the ops conventions
+  these scripts encode
+
 ## License
 
 MIT. See `LICENSE`.
