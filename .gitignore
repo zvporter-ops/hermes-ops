@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime state and output
+bench_results/
+*.json
+!package.json
+*.log
+state/
+*.db
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
